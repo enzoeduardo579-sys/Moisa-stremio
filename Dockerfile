@@ -12,4 +12,4 @@ RUN git clone https://github.com . && npm install --production
 RUN mkdir -p /data
 
 # Inicia o TorrServer e o Moisa juntos na porta 8000
-CMD sh -c "/usr/local/bin/torrserver -p 8090 -d /data & PORT=8000 TORRSERVER_URL=http://127.0.0.1:8090 npm start"
+CMD sh -c "/usr/local/bin/torrserver -p 8090 -d /data & PORT=10000 TORRSERVER_URL=http://127.0.0.1:8090 npm start"
